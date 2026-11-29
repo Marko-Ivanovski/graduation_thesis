@@ -1,0 +1,31 @@
+{
+  "model_key": "llama-3.1-8b",
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "precision": "4-bit NF4, fp16 compute",
+  "quick": false,
+  "date_string": "26 Jul 2024",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.23.0",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2"
+  },
+  "gpu": "Tesla T4",
+  "answer_token_ids": {
+    "CRC": 84439,
+    "control": 2935
+  },
+  "max_tokens": 7749,
+  "mean_tokens": {
+    "zero-shot": 1413.425410660409,
+    "few-shot": 6606.678511565538
+  },
+  "seconds_per_sample": {
+    "few-shot": 1.8577,
+    "zero-shot": 1.4114
+  },
+  "gpu_hours": 5.42,
+  "peak_memory_gb": 8.13,
+  "date": "2026-11-29"
+}
