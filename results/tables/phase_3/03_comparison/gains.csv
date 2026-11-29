@@ -1,0 +1,5 @@
+comparison,gain,ci_low,ci_high,verdict
+3B: few-shot minus zero-shot,-0.0172,-0.0347,0.0005,no real difference
+8B: few-shot minus zero-shot,-0.0565,-0.0735,-0.0403,worse
+zero-shot: 8B minus 3B,0.0383,0.0193,0.0575,better
+few-shot: 8B minus 3B,-0.001,-0.02,0.0189,no real difference
